@@ -26,7 +26,7 @@
   <th>Cons</th>
   <tr>
     <td>Inserível em qualquer projeto python</td>
-    <td></td>
+    <td>Precisa anonimizar um csv de cada vez</td>
   </tr>
   <tr>
     <td>Streamline de livrarias como faker</td>
