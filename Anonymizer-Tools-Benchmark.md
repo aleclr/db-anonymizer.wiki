@@ -29,7 +29,7 @@
     <td></td>
   </tr>
   <tr>
-    <td></td>
+    <td>Streamline de livrarias como faker</td>
     <td></td>
   </tr>
 </table>
