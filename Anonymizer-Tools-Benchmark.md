@@ -25,7 +25,7 @@
   <th>Pros</th>
   <th>Cons</th>
   <tr>
-    <td>Biblioteca inserível em qualquer projeto python</td>
+    <td>Inserível em qualquer projeto python</td>
     <td></td>
   </tr>
   <tr>
