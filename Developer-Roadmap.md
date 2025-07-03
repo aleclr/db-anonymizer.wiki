@@ -1,5 +1,5 @@
 ## 🧪 Funcionalidades a serem adicionadas
 
 - Anonimização de ID's com integridade referencial
-- Logs de regristro de alterações
+- ✅ Logs de regristro de alterações
 - Relatório de conformidade
