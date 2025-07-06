@@ -2,11 +2,11 @@
 
 ### Requisitos
 
-- Anonimização de ID's com integridade referencial
+- ✅ Anonimização de ID's com integridade referencial
 - ✅ Logs de regristro de alterações
-- Relatório de conformidade
+- ✅ Relatório de conformidade
 
-### Updates gerais
+### Updates futuros
 
 - Automatização do processo de criação de tabela para teste
 - Automatização do processo de limpeza de tabelas e logs em rotinas de teste
